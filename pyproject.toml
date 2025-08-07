@@ -1,0 +1,15 @@
+[project]
+name = "qwen3-0-6b-ft"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=1.10.0",
+    "addict>=2.4.0",
+    "datasets==3.2.0",
+    "modelscope==1.22.0",
+    "pandas>=2.3.1",
+    "swanlab>=0.6.8",
+    "transformers>=4.50.0",
+]
